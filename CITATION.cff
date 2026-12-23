@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this independent research project if you use it."
+type: software
+title: "Kenya Malaria Intelligence and Transmission Modelling Platform"
+authors:
+  - family-names: Otieno
+    given-names: Craig Thompson Omondi
+version: "3.4"

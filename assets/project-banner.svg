@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Kenya Malaria Intelligence and Transmission Modelling Platform</title><desc id="desc">Independent research by Craig Thompson Omondi Otieno. Statistical epidemiology, spatial analytics and intervention simulation.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10263C"/><stop offset="1" stop-color="#124F59"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#a6e3dc" opacity=".09"/></pattern></defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<rect x="48" y="44" width="7" height="260" rx="3" fill="#F2B85B"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="76" y="68" fill="#8DE5D3" font-size="19" font-weight="bold" letter-spacing="2">INDEPENDENT RESEARCH · KENYA · 2026</text>
+<text x="74" y="126" fill="#ffffff" font-size="45" font-weight="bold">Kenya Malaria Intelligence</text>
+<text x="74" y="181" fill="#ffffff" font-size="40" font-weight="bold">&amp; Transmission Modelling</text>
+<text x="76" y="226" fill="#d2e5e6" font-size="21">Statistical epidemiology • Spatial analytics • Intervention simulation</text>
+<text x="76" y="278" fill="#F2B85B" font-size="19" font-weight="bold">CRAIG THOMPSON OMONDI OTIENO</text>
+<text x="76" y="309" fill="#d2e5e6" font-size="16">R Shiny research platform  /  v3.4</text></g>
+<g fill="none" stroke-linecap="round"><circle cx="1030" cy="180" r="104" stroke="#91d8d0" opacity=".2" stroke-width="2"/><circle cx="1030" cy="180" r="80" stroke="#91d8d0" opacity=".24" stroke-width="2"/><circle cx="1030" cy="180" r="56" stroke="#91d8d0" opacity=".3" stroke-width="2"/><path d="M945 222L990 164 1032 188 1081 111 1113 140" stroke="#F2B85B" stroke-width="5"/><path d="M945 252L990 216 1032 225 1081 171 1113 178" stroke="#8DE5D3" stroke-width="5"/></g><g fill="#F2B85B"><circle cx="990" cy="164" r="7"/><circle cx="1081" cy="111" r="7"/></g>
+</svg>
