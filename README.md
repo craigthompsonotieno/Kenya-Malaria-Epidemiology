@@ -112,13 +112,24 @@ This is an independent research prototype, not an official product of the Minist
 
 Original research code and documentation are attributed to the researcher. Third-party data and software retain their respective rights and terms. No blanket data or code licence is asserted. Consult the relevant providers' conditions before reuse.
 
+## Author
+
+**Craig Thompson Omondi Otieno**
+
+Data Scientist | Statistician | Independent Researcher
+
+- [GitHub](https://github.com/craigthompsonotieno)
+- [Professional Portfolio](https://craig-data-portfolio.vercel.app/)
+- [Live Research Application](https://craigthompsonotieno.shinyapps.io/kenya-malaria-intelligence/)
+
 ## Citation
 
-Otieno, C. T. O. (2026). *Kenya Malaria Intelligence and Transmission Modelling Platform* (v3.4) [Computer software and independent research project].
+Craig Thompson Omondi Otieno (2026). *Kenya Malaria Intelligence and Transmission Modelling Platform*. Independent Research Project.
 
-See [CITATION.cff](CITATION.cff) for citation metadata.
+https://github.com/craigthompsonotieno/Kenya-Malaria-Epidemiology
 
----
+## Licence
 
-**Craig Thompson Omondi Otieno** · Statistician and Data Scientist  
-[Professional portfolio](https://craig-data-portfolio.vercel.app/) · [GitHub profile](https://github.com/craigthompsonotieno)
+The original source code in this repository is licensed under the [MIT Licence](LICENSE).
+
+Third-party datasets, survey microdata, geographical boundary files and other externally sourced materials are subject to their respective licences and data-use agreements. They are not licensed under the MIT Licence by this repository.
